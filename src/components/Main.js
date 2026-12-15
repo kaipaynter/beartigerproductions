@@ -66,7 +66,7 @@ class Main extends React.Component {
           >
             <span className="image main">
               <StaticImage
-                src="../images/theamericas.webp"
+                src="../images/kpp_posts.png"
                 alt="The Americas"
                 placeholder="blurred"
               />
